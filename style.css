@@ -1,0 +1,49 @@
+img{
+    width: 200px
+}
+
+body {background-color: burlywood; text-align: center; font-family:monospace}
+
+h1 {color: brown; size-adjust: initial; text-align: center;}
+.press {color: brown; size-adjust: initial; text-align: center;}
+
+.macweb {color:yellow; position: absolute; top: 260px; right: 1150px; font-size: 35px}
+.mnc_img {position: absolute; top: 320px; right: 1145px}
+
+.recipe1 {color:yellow; font-size: 40px;}
+.ingredientsmac {color: red; position:absolute; top: 150px; right: 1000px; font-size: 25px;}
+.macaroni {color: rgb(85, 80, 94); position:absolute; top: 190px; right: 1010px; font-size: 25px}
+.ingredientsmac1 { position:absolute; top: 230px; right: 880px; font-size: 17px;}
+.Topping {color: rgb(85, 80, 94); position:absolute; top: 265px; right: 1020px; font-size: 25px}
+.ingredientsmac2 { position:absolute; top: 300px; right: 910px; font-size: 17px;}
+.Sauce {color: rgb(85, 80, 94); position:absolute; top: 360px; right: 1040px; font-size: 25px}
+.ingredientsmac3 { position:absolute; top: 400px; right: 870px; font-size: 17px;}
+.Seasonings {color: rgb(85, 80, 94); position:absolute; top: 510px; right: 915px; font-size: 25px}
+.ingredientsmac4 { position:absolute; top: 550px; right: 970px; font-size: 17px;}
+
+.instructionmac {color: red; position:absolute; top: 150px; right: 365px; font-size: 25px;}
+.Toppings {color: rgb(85, 80, 94); position:absolute; top: 190px; right: 380px; font-size: 25px}
+.instructionmac1 { position:absolute; top: 240px; right: 280px; font-size: 17px;}
+.Saucemac {color: rgb(85, 80, 94); position:absolute; top: 270px; right: 395px; font-size: 25px}
+.instructionmac2 { position:absolute; top: 310px; right: 200px; font-size: 17px;}
+.Assembling {color: rgb(85, 80, 94); position:absolute; top: 640px; right: 360px; font-size: 25px}
+.instructionmac3 { position:absolute; top: 700px; right: 200px; font-size: 17px;}
+
+
+.panweb {color: khaki; position: absolute; top: 260px; right: 650px; font-size: 35px}
+.Pan_img {position: absolute; top: 320px; right: 630px}
+.recipe2 {color: khaki; font-size: 40px;}
+.ingredientspan {color: red; position:absolute; top: 150px; right: 1000px; font-size: 25px;}
+.Pancakes {color: rgb(85, 80, 94); position:absolute; top: 190px; right: 1010px; font-size: 25px}
+.ingredientspan1 { position:absolute; top: 240px; right: 890px; font-size: 17px;}
+.Serve {color: rgb(85, 80, 94); position:absolute; top: 420px; right: 1010px; font-size: 25px}
+.ingredientspan2 { position:absolute; top: 470px; right: 1020px; font-size: 17px;}
+
+.instructionpan {color: red; position:absolute; top: 150px; right: 365px; font-size: 25px;}
+.instructionpan1 { position:absolute; top: 200px; right: 190px; font-size: 17px;}
+
+
+.cookies {color: brown; position: absolute; top: 260px; right: 200px; font-size: 35px}
+.cookie_img {position: absolute; top: 320px; right: 170px}
+
+.more {color: black; position: absolute; top: 600px; right: 610px; font-size: 35px}
